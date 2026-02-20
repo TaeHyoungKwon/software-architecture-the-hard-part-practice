@@ -1,0 +1,13 @@
+subprojects {
+    apply plugin: 'java'
+
+    group = 'com.example'
+
+    java {
+        sourceCompatibility = '17'
+    }
+
+    repositories {
+        mavenCentral()
+    }
+}

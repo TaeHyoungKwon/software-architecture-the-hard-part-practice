@@ -1,0 +1,5 @@
+rootProject.name = 'step2-shared-library'
+
+include 'common-lib'
+include 'order-service'
+include 'payment-service'

@@ -1,0 +1,5 @@
+rootProject.name = 'step3-shared-service'
+
+include 'discount-service'
+include 'order-service'
+include 'payment-service'
